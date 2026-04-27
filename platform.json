@@ -1,0 +1,16 @@
+{
+  "name": "windows_x86",
+  "title": "Windows x86",
+  "description": "Windows x86 (32-bit) is a metafamily of graphical operating systems developed and marketed by Microsoft. Using host OS (Windows, Linux 32/64 or Mac OS X) you can build native application for Windows x86 platform.",
+  "version": "1.3.0",
+    "packageRepositories": [
+    "https://github.com/florian-doerfler/toolchain-gccmingw32/releases/download/latest/"
+  ],
+  "packages": {
+    "toolchain-gccmingw32": {
+      "type": "toolchain",
+      "version": "15.2.0",
+      "downloadUrl": "https://github.com/florian-doerfler/toolchain-gccmingw32/releases/download/v15.2.0/toolchain-gccmingw32-v15.2.0-windows_x86.zip"
+    }
+  }
+}
